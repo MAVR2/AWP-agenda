@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda de Contactos</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Agenda de Contactos</h1>
+        <button id="add-contact">Añadir</button>
+        <input type="text" id="search" placeholder="Buscar">
+        <table>
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Teléfono</th>
+                    <th>Correo</th>
+                </tr>
+            </thead>
+            <tbody id="contact-list">
+                
+            </tbody>
+        </table>
+    </div>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span id="close">&times;</span>
+            <h2>Nuevo Contacto</h2>
+            <input type="text" id="name" placeholder="Nombre">
+            <input type="text" id="phone" placeholder="Teléfono">
+            <input type="email" id="email" placeholder="Correo">
+            <button id="save">Guardar</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
